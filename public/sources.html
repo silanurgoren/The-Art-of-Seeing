@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artworks & Sources | The Art of Seeing.</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f5efe3;
+            color: #40352f;
+            font-family: Georgia, serif;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 24px 6%;
+            border-bottom: 1px solid #d8cbbb;
+        }
+
+        header a {
+            color: #6b303d;
+            font-size: 24px;
+            text-decoration: none;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 24px;
+        }
+
+        .eyebrow {
+            color: #6b303d;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        h1 {
+            color: #6b303d;
+            font-size: clamp(36px, 6vw, 64px);
+            font-weight: normal;
+            line-height: 1.2;
+            margin: 20px 0;
+        }
+
+        .intro {
+            max-width: 750px;
+            font-size: 18px;
+        }
+
+        .notice {
+            background: #ebe2d3;
+            padding: 24px;
+            border-left: 3px solid #6b303d;
+            margin: 35px 0;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #6b303d;
+            margin-bottom: 30px;
+        }
+
+        .source-card {
+            background: #fffaf2;
+            border: 1px solid #ded2c2;
+            padding: 24px;
+            margin-bottom: 16px;
+        }
+
+        .source-card h2 {
+            color: #6b303d;
+            font-size: 23px;
+            font-weight: normal;
+            margin: 0 0 6px;
+        }
+
+        .source-card p {
+            margin: 5px 0;
+        }
+
+        .source-card a {
+            display: inline-block;
+            color: #6b303d;
+            margin-top: 10px;
+        }
+
+        .license {
+            font-size: 13px;
+            color: #76695e;
+        }
+
+        footer {
+            background: #6b303d;
+            color: #f5efe3;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer a {
+            color: #f5efe3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="/">The Art of Seeing.</a>
+    </header>
+
+    <main>
+
+        <a class="back-link" href="/">
+            ← Back to the gallery
+        </a>
+
+        <p class="eyebrow">BEHIND THE COLLECTION</p>
+
+        <h1>Artworks & Sources.</h1>
+
+        <p class="intro">
+            Art connects us across centuries, cultures and experiences.
+            This collection brings together 60 artworks from 12 art
+            movements, with respect for their creators and the institutions
+            that preserve them.
+        </p>
+
+        <div class="notice">
+            <strong>Image Credits & Licensing</strong>
+
+            <p>
+                Artwork images are sourced from Wikimedia Commons.
+                Each entry includes a link to its original source page.
+                Recorded license information is provided for reference.
+                Where verification is pending, this is explicitly indicated.
+            </p>
+        </div>
+
+        <p id="source-count">Loading artwork sources...</p>
+
+        <div id="sources"></div>
+
+    </main>
+
+    <footer>
+        <h2>The Art of Seeing.</h2>
+
+        <p>To look is human. To see is an art.</p>
+
+        <p>An educational web development project · 2026</p>
+
+        <a href="/">Return to the website</a>
+    </footer>
+
+    <script>
+        async function loadSources() {
+            const container = document.getElementById('sources');
+            const count = document.getElementById('source-count');
+
+            try {
+                const response = await fetch('/artwork-sources.json');
+
+                if (!response.ok) {
+                    throw new Error('Unable to load sources');
+                }
+
+                const artworks = await response.json();
+
+                count.textContent = `${artworks.length} artwork sources`;
+
+                artworks.forEach(art => {
+                    const card = document.createElement('article');
+                    card.className = 'source-card';
+
+                    const title = document.createElement('h2');
+                    title.textContent = `${art.id}. ${art.title}`;
+
+                    const artist = document.createElement('p');
+                    artist.textContent = `${art.artist} · ${art.year}`;
+
+                    const license = document.createElement('p');
+                    license.className = 'license';
+                    license.textContent = art.license
+                        ? `Recorded license: ${art.license}`
+                        : 'License: Pending verification';
+
+                    const status = document.createElement('p');
+                    status.className = 'license';
+                    status.textContent = art.licenseStatus || '';
+
+                    const link = document.createElement('a');
+                    link.href = art.source;
+                    link.target = '_blank';
+                    link.rel = 'noopener noreferrer';
+                    link.textContent = 'View original source ↗';
+
+                    card.append(title, artist, license, status, link);
+                    container.appendChild(card);
+                });
+
+            } catch (error) {
+                count.textContent = 'Artwork sources could not be loaded.';
+            }
+        }
+
+        loadSources();
+    </script>
+
+</body>
+</html>

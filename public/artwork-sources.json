@@ -1,0 +1,602 @@
+﻿[
+    {
+        "id":  1,
+        "title":  "The Birth of Venus",
+        "artist":  "Sandro Botticelli",
+        "year":  "c. 1485",
+        "filename":  "birth-of-venus.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  2,
+        "title":  "Primavera",
+        "artist":  "Sandro Botticelli",
+        "year":  "c. 1482",
+        "filename":  "primavera.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  3,
+        "title":  "Mona Lisa",
+        "artist":  "Leonardo da Vinci",
+        "year":  "c. 1503–1519",
+        "filename":  "mona-lisa.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  4,
+        "title":  "The Last Supper",
+        "artist":  "Leonardo da Vinci",
+        "year":  "1495–1498",
+        "filename":  "last-supper.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  5,
+        "title":  "The School of Athens",
+        "artist":  "Raphael",
+        "year":  "1509–1511",
+        "filename":  "school-of-athens.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  6,
+        "title":  "Girl with a Pearl Earring",
+        "artist":  "Johannes Vermeer",
+        "year":  "c. 1665",
+        "filename":  "girl-with-a-pearl-earring.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  7,
+        "title":  "Narcissus",
+        "artist":  "Attributed to Caravaggio",
+        "year":  "c. 1597–1599",
+        "filename":  "narcissus.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Narcissus-Caravaggio_(1594-96)_edited.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  8,
+        "title":  "Las Meninas",
+        "artist":  "Diego Velázquez",
+        "year":  "1656",
+        "filename":  "las-meninas.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  9,
+        "title":  "The Night Watch",
+        "artist":  "Rembrandt",
+        "year":  "1642",
+        "filename":  "night-watch.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  10,
+        "title":  "The Calling of Saint Matthew",
+        "artist":  "Caravaggio",
+        "year":  "1599–1600",
+        "filename":  "calling-of-saint-matthew.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg",
+        "license":  "CC0",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  11,
+        "title":  "The Swing",
+        "artist":  "Jean-Honoré Fragonard",
+        "year":  "1767",
+        "filename":  "the-swing.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:The_Swing_(P430).jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  12,
+        "title":  "The Stolen Kiss",
+        "artist":  "Jean-Honoré Fragonard",
+        "year":  "c. 1788",
+        "filename":  "stolen-kiss.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Jean-Honor%C3%A9_Fragonard_-_The_Stolen_Kiss.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  13,
+        "title":  "The Embarkation for Cythera",
+        "artist":  "Antoine Watteau",
+        "year":  "1717",
+        "filename":  "cythera.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  14,
+        "title":  "The Toilet of Venus",
+        "artist":  "François Boucher",
+        "year":  "1751",
+        "filename":  "toilet-of-venus.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:The_Toilet_of_Venus,_by_Fran%C3%A7ois_Boucher.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  15,
+        "title":  "The Love Letter",
+        "artist":  "Jean-Honoré Fragonard",
+        "year":  "c. 1770",
+        "filename":  "love-letter.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:The_Love_Letter_MET_DP-1014-001.jpg",
+        "license":  "CC0",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  16,
+        "title":  "The Death of Marat",
+        "artist":  "Jacques-Louis David",
+        "year":  "1793",
+        "filename":  "death-of-marat.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  17,
+        "title":  "Oath of the Horatii",
+        "artist":  "Jacques-Louis David",
+        "year":  "1784",
+        "filename":  "oath-of-the-horatii.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Le_Serment_des_Horaces_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3692_;_MR_1432.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  18,
+        "title":  "The Death of Socrates",
+        "artist":  "Jacques-Louis David",
+        "year":  "1787",
+        "filename":  "death-of-socrates.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  19,
+        "title":  "Napoleon Crossing the Alps",
+        "artist":  "Jacques-Louis David",
+        "year":  "1801–1805",
+        "filename":  "napoleon-crossing.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Napoleon_at_the_Great_St._Bernard_-_Jacques-Louis_David_-_Google_Cultural_Institute.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  20,
+        "title":  "Grande Odalisque",
+        "artist":  "Jean-Auguste-Dominique Ingres",
+        "year":  "1814",
+        "filename":  "grande-odalisque.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  21,
+        "title":  "Wanderer above the Sea of Fog",
+        "artist":  "Caspar David Friedrich",
+        "year":  "c. 1818",
+        "filename":  "wanderer.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  22,
+        "title":  "The Great Day of His Wrath",
+        "artist":  "John Martin",
+        "year":  "1851–1853",
+        "filename":  "great-day-of-his-wrath.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  23,
+        "title":  "Liberty Leading the People",
+        "artist":  "Eugène Delacroix",
+        "year":  "1830",
+        "filename":  "liberty-leading.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  24,
+        "title":  "The Raft of the Medusa",
+        "artist":  "Théodore Géricault",
+        "year":  "1818–1819",
+        "filename":  "raft-of-the-medusa.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  25,
+        "title":  "The Monk by the Sea",
+        "artist":  "Caspar David Friedrich",
+        "year":  "1808–1810",
+        "filename":  "monk-by-the-sea.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer_-_Google_Art_Project.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  26,
+        "title":  "The Gleaners",
+        "artist":  "Jean-François Millet",
+        "year":  "1857",
+        "filename":  "the-gleaners.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  27,
+        "title":  "The Stone Breakers",
+        "artist":  "Gustave Courbet",
+        "year":  "1849",
+        "filename":  "stone-breakers.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_The_Stonebreakers_-_WGA05457.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  28,
+        "title":  "A Burial at Ornans",
+        "artist":  "Gustave Courbet",
+        "year":  "1849–1850",
+        "filename":  "burial-at-ornans.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  29,
+        "title":  "The Angelus",
+        "artist":  "Jean-François Millet",
+        "year":  "1857–1859",
+        "filename":  "the-angelus.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay,_1857-1859._%C3%93leo_sobre_lienzo,_55.5_x_66_cm).jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  30,
+        "title":  "The Third-Class Carriage",
+        "artist":  "Honoré Daumier",
+        "year":  "c. 1862–1864",
+        "filename":  "third-class-carriage.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Honor%C3%A9_Daumier,_The_Third-Class_Carriage_-_The_Metropolitan_Museum_of_Art.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  31,
+        "title":  "Impression, Sunrise",
+        "artist":  "Claude Monet",
+        "year":  "1872",
+        "filename":  "impression-sunrise.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  32,
+        "title":  "Woman with a Parasol",
+        "artist":  "Claude Monet",
+        "year":  "1875",
+        "filename":  "woman-with-a-parasol.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  33,
+        "title":  "Water Lilies",
+        "artist":  "Claude Monet",
+        "year":  "1906",
+        "filename":  "water-lilies.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1933.1157_-_Art_Institute_of_Chicago.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  34,
+        "title":  "Bal du moulin de la Galette",
+        "artist":  "Pierre-Auguste Renoir",
+        "year":  "1876",
+        "filename":  "moulin-de-la-galette.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  35,
+        "title":  "The Ballet Class",
+        "artist":  "Edgar Degas",
+        "year":  "1870s",
+        "filename":  "ballet-class.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Edgar_Germain_Hilaire_Degas_021.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  36,
+        "title":  "The Starry Night",
+        "artist":  "Vincent van Gogh",
+        "year":  "1889",
+        "filename":  "starry-night.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  37,
+        "title":  "Almond Blossom",
+        "artist":  "Vincent van Gogh",
+        "year":  "1890",
+        "filename":  "almond-blossom.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  38,
+        "title":  "Café Terrace at Night",
+        "artist":  "Vincent van Gogh",
+        "year":  "1888",
+        "filename":  "cafe-terrace.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_(Place_du_Forum)_1888.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  39,
+        "title":  "A Sunday Afternoon on the Island of La Grande Jatte",
+        "artist":  "Georges Seurat",
+        "year":  "1884–1886",
+        "filename":  "sunday-afternoon.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  40,
+        "title":  "The Card Players",
+        "artist":  "Paul Cézanne",
+        "year":  "1890–1895",
+        "filename":  "card-players.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes,_par_Paul_C%C3%A9zanne.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  41,
+        "title":  "The Soul of the Rose",
+        "artist":  "John William Waterhouse",
+        "year":  "1908",
+        "filename":  "soul-of-the-rose.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Soul_of_the_Rose,_1903.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  42,
+        "title":  "Ophelia",
+        "artist":  "John Everett Millais",
+        "year":  "1851–1852",
+        "filename":  "ophelia.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  43,
+        "title":  "The Lady of Shalott",
+        "artist":  "John William Waterhouse",
+        "year":  "1888",
+        "filename":  "lady-of-shalott.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse,_1888_-_The_Lady_of_Shalott,_1888_version.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  44,
+        "title":  "The Awakening Conscience",
+        "artist":  "William Holman Hunt",
+        "year":  "1853",
+        "filename":  "awakening-conscience.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Hunt-AwakeningConscience1853.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  45,
+        "title":  "Proserpine",
+        "artist":  "Dante Gabriel Rossetti",
+        "year":  "1874",
+        "filename":  "proserpine.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Proserpine_-_Google_Art_Project.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  46,
+        "title":  "The Scream",
+        "artist":  "Edvard Munch",
+        "year":  "1893",
+        "filename":  "the-scream.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  47,
+        "title":  "The Cyclops",
+        "artist":  "Odilon Redon",
+        "year":  "c. 1914",
+        "filename":  "the-cyclops.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops,_c._1914.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  48,
+        "title":  "Isle of the Dead",
+        "artist":  "Arnold Böcklin",
+        "year":  "1880–1886",
+        "filename":  "isle-of-the-dead.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Toteninsel_I_(Basel,_Kunstmuseum).jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  49,
+        "title":  "The Apparition",
+        "artist":  "Gustave Moreau",
+        "year":  "c. 1876",
+        "filename":  "the-apparition.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_-_The_Apparition_-_1943.268_-_Fogg_Museum.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  50,
+        "title":  "The Wounded Angel",
+        "artist":  "Hugo Simberg",
+        "year":  "1903",
+        "filename":  "wounded-angel.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:The_Wounded_Angel_-_Hugo_Simberg.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  51,
+        "title":  "The Kiss",
+        "artist":  "Gustav Klimt",
+        "year":  "1907–1908",
+        "filename":  "the-kiss.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  52,
+        "title":  "Judith I",
+        "artist":  "Gustav Klimt",
+        "year":  "1901",
+        "filename":  "judith.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_039.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  53,
+        "title":  "The Tree of Life (Study)",
+        "artist":  "Gustav Klimt",
+        "year":  "1910–1911",
+        "filename":  "tree-of-life.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Klimt_-_Nine_Cartoons_for_the_Stoclet_Frieze-_Part_4,_Part_of_the_tree_of_life_(1910-11).jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  54,
+        "title":  "The Seasons",
+        "artist":  "Alphonse Mucha",
+        "year":  "1896",
+        "filename":  "the-seasons.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_The_Seasons,_1896.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  55,
+        "title":  "The Arts",
+        "artist":  "Alphonse Mucha",
+        "year":  "1898",
+        "filename":  "the-arts.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Alfons_Mucha_-_The_Arts_(series),_1898.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  56,
+        "title":  "Blue Horse I",
+        "artist":  "Franz Marc",
+        "year":  "1911",
+        "filename":  "blue-horse.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Marc,_Franz_-_Blue_Horse_I_-_Google_Art_Project.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  57,
+        "title":  "The Tower of Blue Horses",
+        "artist":  "Franz Marc",
+        "year":  "1913",
+        "filename":  "tower-of-blue-horses.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Franz_Marc_029a.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  58,
+        "title":  "Street, Berlin",
+        "artist":  "Ernst Ludwig Kirchner",
+        "year":  "1913",
+        "filename":  "street-berlin.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner,_1913,_Street,_Berlin,_oil_on_canvas,_120.6_x_91.1_cm,_MoMA.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  59,
+        "title":  "The Large Blue Horses",
+        "artist":  "Franz Marc",
+        "year":  "1911",
+        "filename":  "large-blue-horses.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Franz_Marc_005.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    },
+    {
+        "id":  60,
+        "title":  "The Fate of the Animals",
+        "artist":  "Franz Marc",
+        "year":  "1913",
+        "filename":  "fate-of-the-animals.jpg",
+        "source":  "https://commons.wikimedia.org/wiki/File:Franz_Marc-The_fate_of_the_animals-1913.jpg",
+        "license":  "Public domain",
+        "licenseStatus":  "License metadata verified via Wikimedia Commons API"
+    }
+]
