@@ -300,8 +300,16 @@ Proje eğitim amacıyla hazırlanmıştır.
 
 ## 11. Canlı Uygulama
 
-Canlı uygulama bağlantısı yayınlama işleminin
-ardından bu bölüme eklenecektir.
+Uygulama Netlify platformu üzerinden yayınlanmıştır.
+
+**Canlı uygulama:**
+https://the-art-of-seeing.netlify.app/
+
+**GitHub proje deposu:**
+https://github.com/silanurgoren/The-Art-of-Seeing
+
+GitHub ve Netlify entegrasyonu sayesinde proje
+güncellemeleri otomatik olarak yayınlanabilmektedir.
 
 ## 12. Sonuç ve Değerlendirme
 
